@@ -1,0 +1,17 @@
+From: "Security Alert" <no-reply@verification-update.com>
+To: "Target User" <user@example.com>
+Subject: Urgent: Unauthorized Login Attempt Detected
+Date: Thu, 09 Apr 2026 20:45:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+    <p>Dear User,</p>
+    <p>Our systems detected an unusual login attempt to your account from an unrecognized IP address in a different country.</p>
+    <p>If this was not you, please click the link below to secure your account immediately:</p>
+    <p><a href="http://YOUR_SERVER_IP/login-verification">Secure My Account Now</a></p>
+    <img src="http://127.0.0.1:1717/white_pixel.png" width="1" height="1">
+    <p>Thank you,<br>IT Security Team</p>
+</body>
+</html>
